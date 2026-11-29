@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/projet-portfolio/static/css/main.d91b65ec.css",
-    "main.js": "/projet-portfolio/static/js/main.cec7a04a.js",
+    "main.js": "/projet-portfolio/static/js/main.d93ed34b.js",
     "static/media/fond-ecran-portfolio.png": "/projet-portfolio/static/media/fond-ecran-portfolio.7a086b99ed678522d23f.png",
     "static/media/Méthode-Agile.png": "/projet-portfolio/static/media/Méthode-Agile.31bcb5cf0d92ef9bdcea.png",
     "static/media/Capture-maquettes2.png": "/projet-portfolio/static/media/Capture-maquettes2.d890ad375c60926db5c9.png",
-    "static/media/image.png": "/projet-portfolio/static/media/image.e675731e928569b1aee1.png",
+    "static/media/Persona.png": "/projet-portfolio/static/media/Persona.e675731e928569b1aee1.png",
     "static/media/Capture-maquette2.png": "/projet-portfolio/static/media/Capture-maquette2.026d04559746158801f1.png",
     "static/media/Trivy-faille-vulnérabilités-2.jpg": "/projet-portfolio/static/media/Trivy-faille-vulnérabilités-2.3443c0fbe87ce059a9ea.jpg",
     "static/media/Capture-maquette.png": "/projet-portfolio/static/media/Capture-maquette.a8ad1736bfdb3b6f624e.png",
@@ -21,7 +21,7 @@
     "static/media/Annexe2-dossier-pro.jpg": "/projet-portfolio/static/media/Annexe2-dossier-pro.9d2677b061707c2d9125.jpg",
     "static/media/Capture-diagramme-cas-utilisation.png": "/projet-portfolio/static/media/Capture-diagramme-cas-utilisation.16349dcaab6e9560e3e4.png",
     "static/media/Capture-mcd.png": "/projet-portfolio/static/media/Capture-mcd.c3f8d52c50181537ea5e.png",
-    "static/media/LEAFLET.jpg": "/projet-portfolio/static/media/LEAFLET.107a1f05c55f278fdfeb.jpg",
+    "static/media/LEAFLET-code.jpg": "/projet-portfolio/static/media/LEAFLET-code.107a1f05c55f278fdfeb.jpg",
     "static/media/Capture d’écran Dockerfile react.jpg": "/projet-portfolio/static/media/Capture d’écran Dockerfile react.eca1de3c6768ceeca629.jpg",
     "static/media/Capture d'écran 2025-09-05 055443.png": "/projet-portfolio/static/media/Capture d'écran 2025-09-05 055443.82852156dcdcb4ee0156.png",
     "static/media/CV_2026_NADEGE_GAUTIER.pdf": "/projet-portfolio/static/media/CV_2026_NADEGE_GAUTIER.fcba9a985bc5fe67e48e.pdf",
@@ -38,13 +38,13 @@
     "static/media/Capture-wireframes3.png": "/projet-portfolio/static/media/Capture-wireframes3.94e3b837d4ba3272ddac.png",
     "static/media/Capture-wireframe1.png": "/projet-portfolio/static/media/Capture-wireframe1.80901a7604c646727309.png",
     "static/media/Capture-tests.png": "/projet-portfolio/static/media/Capture-tests.b244f5f673b118b8bd1f.png",
-    "static/media/LEAFLET2.jpg": "/projet-portfolio/static/media/LEAFLET2.3b0ab06ad48a1367d241.jpg",
+    "static/media/LEAFLET-carte.jpg": "/projet-portfolio/static/media/LEAFLET-carte.3b0ab06ad48a1367d241.jpg",
     "index.html": "/projet-portfolio/index.html",
     "main.d91b65ec.css.map": "/projet-portfolio/static/css/main.d91b65ec.css.map",
-    "main.cec7a04a.js.map": "/projet-portfolio/static/js/main.cec7a04a.js.map"
+    "main.d93ed34b.js.map": "/projet-portfolio/static/js/main.d93ed34b.js.map"
   },
   "entrypoints": [
     "static/css/main.d91b65ec.css",
-    "static/js/main.cec7a04a.js"
+    "static/js/main.d93ed34b.js"
   ]
 }
