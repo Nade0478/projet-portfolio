@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/projet-portfolio/static/css/main.d91b65ec.css",
-    "main.js": "/projet-portfolio/static/js/main.7066827b.js",
+    "main.js": "/projet-portfolio/static/js/main.2b9de552.js",
     "static/media/fond-ecran-portfolio.png": "/projet-portfolio/static/media/fond-ecran-portfolio.7a086b99ed678522d23f.png",
     "static/media/Capture-maquettes2.png": "/projet-portfolio/static/media/Capture-maquettes2.d890ad375c60926db5c9.png",
     "static/media/Persona.png": "/projet-portfolio/static/media/Persona.e675731e928569b1aee1.png",
@@ -11,7 +11,7 @@
     "static/media/Capture-deploiement-front-netifly.png": "/projet-portfolio/static/media/Capture-deploiement-front-netifly.b91473fd596ace77aaae.png",
     "static/media/Workbench-Sql.jpg": "/projet-portfolio/static/media/Workbench-Sql.6d67fd503cef38ee8ad8.jpg",
     "static/media/Suivi-projet-sur-Clickup.com.jpg": "/projet-portfolio/static/media/Suivi-projet-sur-Clickup.com.3b5236cdb4f5b0669373.jpg",
-    "static/media/cycle_methode_agile_scrum.png": "/projet-portfolio/static/media/cycle_methode_agile_scrum.571691e2ca83440aa41b.png",
+    "static/media/Cycle_methode_agile_scrum.png": "/projet-portfolio/static/media/Cycle_methode_agile_scrum.571691e2ca83440aa41b.png",
     "static/media/Capture-maquettte-tache-achevé.png": "/projet-portfolio/static/media/Capture-maquettte-tache-achevé.60b62bc1e8af6a2bbea9.png",
     "static/media/CV Conseiller clientèle à distance.pdf": "/projet-portfolio/static/media/CV Conseiller clientèle à distance.0bb7f89b1e587c433b7e.pdf",
     "static/media/CV_secrétaire administrative.pdf": "/projet-portfolio/static/media/CV_secrétaire administrative.042fe7a139fa46c3ffdc.pdf",
@@ -41,10 +41,10 @@
     "static/media/LEAFLET-carte.jpg": "/projet-portfolio/static/media/LEAFLET-carte.3b0ab06ad48a1367d241.jpg",
     "index.html": "/projet-portfolio/index.html",
     "main.d91b65ec.css.map": "/projet-portfolio/static/css/main.d91b65ec.css.map",
-    "main.7066827b.js.map": "/projet-portfolio/static/js/main.7066827b.js.map"
+    "main.2b9de552.js.map": "/projet-portfolio/static/js/main.2b9de552.js.map"
   },
   "entrypoints": [
     "static/css/main.d91b65ec.css",
-    "static/js/main.7066827b.js"
+    "static/js/main.2b9de552.js"
   ]
 }
